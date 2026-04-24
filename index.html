@@ -1,0 +1,1059 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>4C Framework — Giao việc cho AI như giao cho nhân viên giỏi</title>
+    <meta name="description" content="Framework 4C (Context, Commission, Content, Criteria) — khung tư duy giúp giao việc cho AI hiệu quả, với công cụ thực hành tương tác ngay trên trang.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- ═══════════════════════════════════════ -->
+    <!-- NAV -->
+    <!-- ═══════════════════════════════════════ -->
+    <nav class="nav">
+        <div class="nav-inner">
+            <span class="nav-logo">4C</span>
+            <div class="nav-links">
+                <a href="#matrix">4C Matrix</a>
+                <a href="#deep-dive">Chi tiết</a>
+                <a href="#builder">Prompt Builder</a>
+                <a href="#feedback">Feedback Loop</a>
+                <a href="#checklist">Checklist</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- ═══════════════════════════════════════ -->
+    <!-- SECTION 1: HERO -->
+    <!-- ═══════════════════════════════════════ -->
+    <section class="section hero" id="hero">
+        <div class="hero-bg-grid"></div>
+        <div class="hero-content">
+            <div class="hero-badge">
+                <span class="badge-dot"></span>
+                AI Delegation Framework
+            </div>
+            <h1 class="hero-title">
+                Giao việc cho AI<br>
+                <span class="gradient-text">như giao cho nhân viên giỏi</span>
+            </h1>
+            <p class="hero-subtitle">
+                Output AI nhạt không phải do AI dở — mà do <strong>brief sai</strong>.<br>
+                Framework 4C giúp bạn mô tả đúng việc cần làm, để AI ra đúng ý.
+            </p>
+            <div class="hero-stats">
+                <div class="stat">
+                    <span class="stat-num">4</span>
+                    <span class="stat-label">thành phần</span>
+                </div>
+                <div class="stat-divider"></div>
+                <div class="stat">
+                    <span class="stat-num">3</span>
+                    <span class="stat-label">mức độ task</span>
+                </div>
+                <div class="stat-divider"></div>
+                <div class="stat">
+                    <span class="stat-num">∞</span>
+                    <span class="stat-label">vòng feedback</span>
+                </div>
+            </div>
+            <div class="hero-actions">
+                <a href="#matrix" class="btn btn-primary">
+                    Khám phá 4C
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 13l5 5 5-5M7 6l5 5 5-5"/></svg>
+                </a>
+                <a href="#builder" class="btn btn-ghost">Bắt đầu viết brief</a>
+            </div>
+        </div>
+        <div class="hero-visual">
+            <div class="hero-matrix-preview">
+                <div class="hmatrix-cell c1"><span>C1</span><small>Context</small></div>
+                <div class="hmatrix-cell c2"><span>C2</span><small>Commission</small></div>
+                <div class="hmatrix-cell c3"><span>C3</span><small>Content</small></div>
+                <div class="hmatrix-cell c4"><span>C4</span><small>Criteria</small></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════ -->
+    <!-- SECTION 2: 4C MATRIX (Interactive) -->
+    <!-- ═══════════════════════════════════════ -->
+    <section class="section" id="matrix">
+        <div class="container">
+            <div class="section-header reveal">
+                <div class="section-tag">Feature chính</div>
+                <h2 class="section-title">4C Matrix — Bức tranh toàn cảnh</h2>
+                <p class="section-desc">Bốn thành phần của một brief hoàn chỉnh. Click vào từng ô để xem chi tiết.</p>
+            </div>
+
+            <div class="matrix-container reveal">
+                <!-- Axis Labels -->
+                <div class="matrix-x-label"><span>← HIỆN TẠI (input)</span> <span>TƯƠNG LAI (output) →</span></div>
+                <div class="matrix-y-label"><span>TỔNG THỂ</span></div>
+                <div class="matrix-y-label matrix-y-label-2"><span>CHI TIẾT</span></div>
+
+                <div class="matrix-grid">
+                    <div class="matrix-cell matrix-cell-c1" data-c="1" tabindex="0" role="button" aria-expanded="false">
+                        <div class="cell-icon">💡</div>
+                        <div class="cell-label">C1 — Context</div>
+                        <div class="cell-tagline">AI phải <strong>HIỂU</strong> gì?</div>
+                        <div class="cell-expand">
+                            <div class="cell-expand-inner">
+                                <h3>Context — Bối cảnh (tổng thể)</h3>
+                                <p>AI không biết gì ngoài những gì bạn nói. Context quyết định 60-70% chất lượng output.</p>
+                                <p>Dùng <strong>5W1H</strong>: Who, What, When, Where, Why, How để đảm bảo đủ bối cảnh.</p>
+                                <div class="cell-expand-example">
+                                    <div class="example-item"><strong>Who:</strong> Ai giao? Ai đọc?</div>
+                                    <div class="example-item"><strong>What:</strong> Việc gì? Dự án gì?</div>
+                                    <div class="example-item"><strong>When:</strong> Deadline? Thời điểm?</div>
+                                    <div class="example-item"><strong>Where:</strong> Kênh nào? Nền tảng nào?</div>
+                                    <div class="example-item"><strong>Why:</strong> Mục đích thật sự là gì?</div>
+                                    <div class="example-item"><strong>How:</strong> Tone? Phong cách?</div>
+                                </div>
+                                <div class="cell-expand-tip">💡 Context lặp lại qua nhiều task → đưa vào system prompt (xem Prompt Architect)</div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="matrix-cell matrix-cell-c2" data-c="2" tabindex="0" role="button" aria-expanded="false">
+                        <div class="cell-icon">🎯</div>
+                        <div class="cell-label">C2 — Commission</div>
+                        <div class="cell-tagline">AI phải <strong>LÀM</strong> gì?</div>
+                        <div class="cell-expand">
+                            <div class="cell-expand-inner">
+                                <h3>Commission — Việc giao + Kỳ vọng (tổng thể)</h3>
+                                <p>Sau khi AI hiểu bối cảnh, cần biết kết quả mong muốn. Mô tả càng kỹ, output càng rõ.</p>
+                                <div class="commission-layers">
+                                    <div class="layer">
+                                        <span class="layer-num">1</span>
+                                        <div>
+                                            <strong>Động từ chính xác</strong><br>
+                                            <small>viết / phân tích / so sánh / tóm tắt / đề xuất / phản biện / chỉnh sửa / dịch</small>
+                                        </div>
+                                    </div>
+                                    <div class="layer">
+                                        <span class="layer-num">2</span>
+                                        <div>
+                                            <strong>Hình dung output</strong><br>
+                                            <small>Format? Độ dài? Cấu trúc? Ví dụ cụ thể?</small>
+                                        </div>
+                                    </div>
+                                    <div class="layer">
+                                        <span class="layer-num">3</span>
+                                        <div>
+                                            <strong>Outcome sau output</strong><br>
+                                            <small>Người đọc cần hành động gì?</small>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="cell-expand-tip">📌 Output = thứ AI trả về. Outcome = kết quả thực tế ngoài đời.</div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="matrix-cell matrix-cell-c3" data-c="3" tabindex="0" role="button" aria-expanded="false">
+                        <div class="cell-icon">📦</div>
+                        <div class="cell-label">C3 — Content</div>
+                        <div class="cell-tagline">AI <strong>DÙNG</strong> gì để làm?</div>
+                        <div class="cell-expand">
+                            <div class="cell-expand-inner">
+                                <h3>Content — Nguyên liệu (chi tiết)</h3>
+                                <p>Context là tổng thể, Content là chi tiết để cá nhân hoá. Không bắt buộc với mọi task, nhưng có thì output nhảy vọt.</p>
+                                <div class="content-types">
+                                    <div class="content-type">
+                                        <span class="ct-icon">📊</span>
+                                        <strong>Dữ liệu thô</strong>
+                                        <small>Số liệu, trích dẫn, case study cụ thể</small>
+                                    </div>
+                                    <div class="content-type">
+                                        <span class="ct-icon">📁</span>
+                                        <strong>Tài liệu nội bộ</strong>
+                                        <small>Brand guideline, SOP, policy, persona</small>
+                                    </div>
+                                    <div class="content-type">
+                                        <span class="ct-icon">📝</span>
+                                        <strong>Mẫu tham chiếu</strong>
+                                        <small>Bài cũ làm tốt, ví dụ đối thủ hay, template</small>
+                                    </div>
+                                    <div class="content-type">
+                                        <span class="ct-icon">⚠️</span>
+                                        <strong>Ràng buộc nghiệp vụ</strong>
+                                        <small>Từ bắt buộc, từ cấm, quy định ngành</small>
+                                    </div>
+                                </div>
+                                <div class="cell-expand-tip">⚡ Task cần cá nhân hoá mà thiếu Content → không prompt nào cứu được.</div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="matrix-cell matrix-cell-c4" data-c="4" tabindex="0" role="button" aria-expanded="false">
+                        <div class="cell-icon">📏</div>
+                        <div class="cell-label">C4 — Criteria</div>
+                        <div class="cell-tagline">AI <strong>KHÔNG ĐƯỢC</strong> gì?</div>
+                        <div class="cell-expand">
+                            <div class="cell-expand-inner">
+                                <h3>Criteria — Tiêu chí + Ranh giới (chi tiết)</h3>
+                                <p>Commission là việc AI phải làm. Criteria là ranh giới những gì AI <em>không được</em> làm + thước đo để đánh giá.</p>
+                                <div class="criteria-dual">
+                                    <div class="criteria-side criteria-positive">
+                                        <h4>✅ Checklist dương (phải đạt)</h4>
+                                        <ul>
+                                            <li>Định lượng: độ dài, số mục, số nguồn</li>
+                                            <li>Định tính: tone, góc nhìn, mức thuyết phục</li>
+                                            <li>Cấu trúc: có mở/thân/kết, có CTA, có ví dụ</li>
+                                        </ul>
+                                    </div>
+                                    <div class="criteria-side criteria-negative">
+                                        <h4>❌ Checklist âm (cấm phạm)</h4>
+                                        <ul>
+                                            <li>Không sáo ngữ, không thuật ngữ khó hiểu</li>
+                                            <li>Không bịa số liệu, không trích nguồn ảo</li>
+                                            <li>Không lặp ý, không xu nịnh</li>
+                                            <li>Không kết luận áp đặt, không lời khuyên pháp lý/y tế</li>
+                                        </ul>
+                                    </div>
+                                </div>
+                                <div class="cell-expand-tip">🔑 Criteria viết ở bước brief → dùng lại ở bước feedback. Viết trước = AI tự critique được.</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="matrix-arrow-x">
+                    <span>HIỆN TẠI</span>
+                    <div class="arrow-line"><div class="arrow-head"></div></div>
+                    <span>TƯƠNG LAI</span>
+                </div>
+            </div>
+
+            <!-- Quick reference -->
+            <div class="quick-ref reveal">
+                <h3>Luật đọc nhanh</h3>
+                <div class="quick-ref-grid">
+                    <div class="qr-item">
+                        <span class="qr-label">Input</span>
+                        <span class="qr-desc">C1 + C3 — Bối cảnh + Nguyên liệu</span>
+                    </div>
+                    <div class="qr-item">
+                        <span class="qr-label">Output</span>
+                        <span class="qr-desc">C2 + C4 — Việc giao + Tiêu chí</span>
+                    </div>
+                    <div class="qr-item">
+                        <span class="qr-label">Tổng thể</span>
+                        <span class="qr-desc">C1 + C2 — Định hướng rộng</span>
+                    </div>
+                    <div class="qr-item">
+                        <span class="qr-label">Chi tiết</span>
+                        <span class="qr-desc">C3 + C4 — Cá nhân hoá + Ranh giới</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════ -->
+    <!-- SECTION 3: DEEP DIVE — 4C TABS -->
+    <!-- ═══════════════════════════════════════ -->
+    <section class="section section-dark" id="deep-dive">
+        <div class="container">
+            <div class="section-header reveal">
+                <div class="section-tag">Chi tiết</div>
+                <h2 class="section-title">Đi sâu vào từng C</h2>
+                <p class="section-desc">Tìm hiểu cấu trúc và cách dùng từng thành phần của framework 4C.</p>
+            </div>
+
+            <div class="tabs reveal">
+                <div class="tab-list" role="tablist">
+                    <button class="tab-btn active" data-tab="c1" role="tab" aria-selected="true">
+                        <span class="tab-icon">💡</span>
+                        <span>C1 — Context</span>
+                    </button>
+                    <button class="tab-btn" data-tab="c2" role="tab" aria-selected="false">
+                        <span class="tab-icon">🎯</span>
+                        <span>C2 — Commission</span>
+                    </button>
+                    <button class="tab-btn" data-tab="c3" role="tab" aria-selected="false">
+                        <span class="tab-icon">📦</span>
+                        <span>C3 — Content</span>
+                    </button>
+                    <button class="tab-btn" data-tab="c4" role="tab" aria-selected="false">
+                        <span class="tab-icon">📏</span>
+                        <span>C4 — Criteria</span>
+                    </button>
+                </div>
+
+                <!-- Tab C1 -->
+                <div class="tab-panel active" id="tab-c1" role="tabpanel">
+                    <div class="tab-content">
+                        <div class="tab-text">
+                            <h3>C1 — Context: Bối cảnh tổng thể</h3>
+                            <p class="tab-lead">"Context is king" — AI không biết gì ngoài những gì bạn nói. Context quyết định <strong>60-70%</strong> chất lượng output.</p>
+                            <p>Dùng <strong>5W1H</strong> để kiểm tra bối cảnh đã đủ chưa. Hover từng hàng để xem ví dụ.</p>
+                        </div>
+                        <div class="tab-interactive">
+                            <div class="table-5w1h">
+                                <div class="t5w-row" data-tip="Ai giao việc (vai trò, ngành)? Ai đọc/dùng output (đối tượng cuối)?">
+                                    <div class="t5w-q"><span class="t5w-icon">👤</span><strong>Who</strong></div>
+                                    <div class="t5w-a">Ai giao? Ai đọc?</div>
+                                    <div class="t5w-tip">Ví dụ: "Tôi là giám đốc Sellator, tư vấn cho SME Việt Nam. Đối tượng đọc là founder các doanh nghiệp nhỏ 10-50 nhân viên."</div>
+                                </div>
+                                <div class="t5w-row" data-tip="Việc thuộc loại gì? Nằm trong dự án/chiến dịch/quy trình nào?">
+                                    <div class="t5w-q"><span class="t5w-icon">📋</span><strong>What</strong></div>
+                                    <div class="t5w-a">Việc gì? Dự án gì?</div>
+                                    <div class="t5w-tip">Ví dụ: "Việc này nằm trong chiến dịch content tháng 5 cho thương hiệu cá nhân của tôi trên LinkedIn."</div>
+                                </div>
+                                <div class="t5w-row" data-tip="Thời điểm? Deadline? Có yếu tố mùa vụ không?">
+                                    <div class="t5w-q"><span class="t5w-icon">📅</span><strong>When</strong></div>
+                                    <div class="t5w-a">Deadline? Thời điểm?</div>
+                                    <div class="t5w-tip">Ví dụ: "Deadline thứ 6 tuần này. Đăng vào giờ vàng 8-10h sáng thứ 2."</div>
+                                </div>
+                                <div class="t5w-row" data-tip="Kênh/nền tảng nào? (LinkedIn ≠ Facebook ≠ email nội bộ)">
+                                    <div class="t5w-q"><span class="t5w-icon">📍</span><strong>Where</strong></div>
+                                    <div class="t5w-a">Kênh nào? Nền tảng nào?</div>
+                                    <div class="t5w-tip">Ví dụ: "Đăng trên LinkedIn, không phải Facebook. LinkedIn cần professional tone, có thể dài hơn."</div>
+                                </div>
+                                <div class="t5w-row" data-tip="Mục đích thật sự là gì? Không phải 'làm cho có' mà 'để đạt X'">
+                                    <div class="t5w-q"><span class="t5w-icon">🎯</span><strong>Why</strong></div>
+                                    <div class="t5w-a">Mục đích thật sự?</div>
+                                    <div class="t5w-tip">Ví dụ: "Để thu 3-5 inbox khách hỏi dịch vụ tư vấn, không phải để 'cho biết mình có viết'."</div>
+                                </div>
+                                <div class="t5w-row" data-tip="Cách tiếp cận mong muốn? Tone? Phong cách?">
+                                    <div class="t5w-q"><span class="t5w-icon">🎨</span><strong>How</strong></div>
+                                    <div class="t5w-a">Tone? Phong cách?</div>
+                                    <div class="t5w-tip">Ví dụ: "Tone chuyên gia thẳng thắn, không nịnh, có dẫn chứng cụ thể. Tránh sáo ngữ và cliche."</div>
+                                </div>
+                            </div>
+                            <p class="tab-tip-note">👆 Hover hoặc click từng hàng để xem ví dụ</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Tab C2 -->
+                <div class="tab-panel" id="tab-c2" role="tabpanel">
+                    <div class="tab-content">
+                        <div class="tab-text">
+                            <h3>C2 — Commission: Việc giao + Kỳ vọng</h3>
+                            <p class="tab-lead">Sau khi AI hiểu bối cảnh, cần biết <strong>tương lai muốn gì</strong>. Mô tả kỳ vọng càng kỹ, output càng rõ.</p>
+                            <p>Một Commission hoàn chỉnh cần 3 tầng. Thiếu tầng nào, output thiếu đó.</p>
+                        </div>
+                        <div class="tab-interactive">
+                            <div class="commission-3layers">
+                                <div class="cl3-layer">
+                                    <div class="cl3-num">1</div>
+                                    <div class="cl3-body">
+                                        <h4>Động từ chính xác</h4>
+                                        <div class="cl3-verbs">
+                                            <span class="verb-pill">viết</span>
+                                            <span class="verb-pill">phân tích</span>
+                                            <span class="verb-pill">so sánh</span>
+                                            <span class="verb-pill">tóm tắt</span>
+                                            <span class="verb-pill">đề xuất</span>
+                                            <span class="verb-pill">phản biện</span>
+                                            <span class="verb-pill">chỉnh sửa</span>
+                                            <span class="verb-pill">dịch</span>
+                                        </div>
+                                        <p class="cl3-warn">⚠️ KHÔNG dùng: "giúp tôi với", "làm cho tôi"</p>
+                                    </div>
+                                </div>
+                                <div class="cl3-layer">
+                                    <div class="cl3-num">2</div>
+                                    <div class="cl3-body">
+                                        <h4>Hình dung output</h4>
+                                        <div class="cl3-examples">
+                                            <div class="cl3-ex">📝 "Bài 800 chữ, 3 đoạn, mở bằng câu hỏi"</div>
+                                            <div class="cl3-ex">📊 "Bảng 5 cột, mỗi hàng 1 đối thủ"</div>
+                                            <div class="cl3-ex">📧 "Email 3 đoạn, subject ≤60 ký tự"</div>
+                                            <div class="cl3-ex">🎯 "Slide 10 trang, mỗi trang 1 insight + 1 số liệu"</div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="cl3-layer">
+                                    <div class="cl3-num">3</div>
+                                    <div class="cl3-body">
+                                        <h4>Outcome sau output</h4>
+                                        <div class="cl3-vs">
+                                            <div class="vs-item">
+                                                <span class="vs-badge output-badge">Output</span>
+                                                <span>thứ AI trả về (bài viết, bảng, slide)</span>
+                                            </div>
+                                            <div class="vs-divider">
+                                                <span>≠</span>
+                                            </div>
+                                            <div class="vs-item">
+                                                <span class="vs-badge outcome-badge">Outcome</span>
+                                                <span>kết quả thực ngoài đời (khách inbox, sếp duyệt, follower tăng)</span>
+                                            </div>
+                                        </div>
+                                        <p class="cl3-insight">💡 "Viết bài LinkedIn" → chung chung. "Viết bài LinkedIn để thu 3-5 inbox khách hỏi dịch vụ tư vấn" → rõ hẳn.</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Tab C3 -->
+                <div class="tab-panel" id="tab-c3" role="tabpanel">
+                    <div class="tab-content">
+                        <div class="tab-text">
+                            <h3>C3 — Content: Nguyên liệu đầu vào</h3>
+                            <p class="tab-lead">Context là tổng thể, Content là chi tiết để <strong>cá nhân hoá</strong>. Không bắt buộc mọi task, nhưng có thì output nhảy vọt.</p>
+                        </div>
+                        <div class="tab-interactive">
+                            <div class="content-cards">
+                                <div class="content-card">
+                                    <div class="cc-icon">📊</div>
+                                    <h4>Dữ liệu thô</h4>
+                                    <p>Số liệu, trích dẫn, quote, research, case study cụ thể</p>
+                                    <div class="cc-example">"Dùng số liệu từ báo cáo Q1 2026, trích dẫn nguồn đính kèm"</div>
+                                </div>
+                                <div class="content-card">
+                                    <div class="cc-icon">📁</div>
+                                    <h4>Tài liệu nội bộ</h4>
+                                    <p>Brand guideline, SOP, policy, persona khách hàng, báo cáo</p>
+                                    <div class="cc-example">"Tuân thủ brand guideline đính kèm, tone chuyên gia thẳng thắn"</div>
+                                </div>
+                                <div class="content-card">
+                                    <div class="cc-icon">📝</div>
+                                    <h4>Mẫu tham chiếu</h4>
+                                    <p>Bài cũ làm tốt (match style), ví dụ đối thủ hay, template</p>
+                                    <div class="cc-example">"Style giống bài [link], có 1 câu hook mạnh đầu"</div>
+                                </div>
+                                <div class="content-card">
+                                    <div class="cc-icon">⚠️</div>
+                                    <h4>Ràng buộc nghiệp vụ</h4>
+                                    <p>Từ bắt buộc có, từ cấm, quy định ngành, giới hạn pháp lý</p>
+                                    <div class="cc-example">"Không đề cập giá cả cụ thể, tránh so sánh trực tiếp với đối thủ"</div>
+                                </div>
+                            </div>
+                            <div class="content-rules">
+                                <div class="cr-item cr-must">
+                                    <span class="cr-badge">BẮT BUỘC</span>
+                                    <span>Task cần cá nhân hoá (viết đúng giọng, đúng brand, đúng số liệu)</span>
+                                </div>
+                                <div class="cr-item cr-skip">
+                                    <span class="cr-badge">CÓ THỂ BỎ</span>
+                                    <span>Task chung chung (hỏi kiến thức, brainstorm thô)</span>
+                                </div>
+                                <div class="cr-item cr-warn">
+                                    <span class="cr-badge">CẢNH BÁO</span>
+                                    <span>Đừng dán nguyên 50 trang rồi bảo "tóm lại". Lọc phần liên quan nhất.</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Tab C4 -->
+                <div class="tab-panel" id="tab-c4" role="tabpanel">
+                    <div class="tab-content">
+                        <div class="tab-text">
+                            <h3>C4 — Criteria: Tiêu chí + Ranh giới</h3>
+                            <p class="tab-lead">Commission là việc AI <strong>phải làm</strong>. Criteria là ranh giới những gì AI <strong>không được làm</strong> + thước đo để đánh giá.</p>
+                            <p>Criteria viết ở bước brief → <strong>dùng lại</strong> ở bước feedback. Đây là điểm khác biệt lớn nhất so với cách làm thông thường.</p>
+                        </div>
+                        <div class="tab-interactive">
+                            <div class="criteria-dual-full">
+                                <div class="cdd-block cdd-positive">
+                                    <h4>✅ Checklist DƯƠNG — Phải đạt</h4>
+                                    <div class="criteria-checklist">
+                                        <div class="cl-item">
+                                            <div class="cl-item-header">
+                                                <span class="cl-type">Định lượng</span>
+                                            </div>
+                                            <p>Độ dài: 800-1000 chữ | Số mục: 3-5 | Số nguồn trích: ≥2 | Số luận điểm: 3</p>
+                                        </div>
+                                        <div class="cl-item">
+                                            <div class="cl-item-header">
+                                                <span class="cl-type">Định tính</span>
+                                            </div>
+                                            <p>Tone: chuyên gia thẳng thắn, không xu nịnh | Góc nhìn: có dẫn chứng cụ thể | Mức thuyết phục: người đọc phải hành động được</p>
+                                        </div>
+                                        <div class="cl-item">
+                                            <div class="cl-item-header">
+                                                <span class="cl-type">Cấu trúc</span>
+                                            </div>
+                                            <p>Có mở (câu hỏi/dẫn dắt) | Có thân (3 luận điểm chính) | Có kết (CTA rõ ràng) | Có ví dụ minh hoạ</p>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="cdd-block cdd-negative">
+                                    <h4>❌ Checklist ÂM — Cấm phạm</h4>
+                                    <div class="criteria-checklist">
+                                        <div class="cl-item">
+                                            <div class="cl-item-header">
+                                                <span class="cl-type">Cấm dùng</span>
+                                            </div>
+                                            <p>❌ Sáo ngữ ("trong thời đại 4.0...") | ❌ Thuật ngữ khó hiểu | ❌ Emoji quá nhiều | ❌ Em-dash liên tục | ❌ Câu hỏi tu từ mở đầu ("Bạn có bao giờ...")</p>
+                                        </div>
+                                        <div class="cl-item">
+                                            <div class="cl-item-header">
+                                                <span class="cl-type">Cấm kết luận</span>
+                                            </div>
+                                            <p>❌ Kết luận áp đặt | ❌ Lời khuyên y tế/pháp lý/tài chính | ❌ Bịa số liệu | ❌ Trích nguồn không có thật</p>
+                                        </div>
+                                        <div class="cl-item">
+                                            <div class="cl-item-header">
+                                                <span class="cl-type">Cấm phong cách</span>
+                                            </div>
+                                            <p>❌ Lặp ý | ❌ Chào xu nịnh ("Cảm ơn bạn đã đọc!") | ❌ "Đây là câu hỏi hay!" | ❌ Cliffhanger giả</p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="criteria-key-insight">
+                                <span class="ki-icon">🔑</span>
+                                <p><strong>Criteria viết TRƯỚC</strong> (bước brief) → dùng làm thước đo TỰ ĐỘNG ở bước feedback. Viết sau = review thủ công. Viết trước = AI tự critique được.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════ -->
+    <!-- SECTION 4: TASK LEVEL SELECTOR -->
+    <!-- ═══════════════════════════════════════ -->
+    <section class="section" id="task-level">
+        <div class="container">
+            <div class="section-header reveal">
+                <div class="section-tag">Cá nhân hoá</div>
+                <h2 class="section-title">3 Mức độ áp dụng 4C</h2>
+                <p class="section-desc">Không phải task nào cũng cần 4C đủ. Chọn mức phù hợp với độ quan trọng của task.</p>
+            </div>
+
+            <div class="level-selector reveal">
+                <div class="level-options">
+                    <button class="level-btn" data-level="quick">
+                        <div class="level-badge">⚡</div>
+                        <div class="level-info">
+                            <strong>Hỏi nhanh</strong>
+                            <span>Kiến thức, tra cứu, brainstorm throwaway</span>
+                        </div>
+                    </button>
+                    <button class="level-btn active" data-level="normal">
+                        <div class="level-badge">📝</div>
+                        <div class="level-info">
+                            <strong>Task thường</strong>
+                            <span>Email, post ngắn, phân tích đơn giản, tóm tắt</span>
+                        </div>
+                    </button>
+                    <button class="level-btn" data-level="important">
+                        <div class="level-badge">🏆</div>
+                        <div class="level-info">
+                            <strong>Task quan trọng</strong>
+                            <span>Bài sẽ publish, báo cáo, tư vấn khách hàng</span>
+                        </div>
+                    </button>
+                </div>
+
+                <div class="level-matrix" id="level-matrix">
+                    <div class="lm-header">
+                        <div class="lm-cell lm-cell-empty"></div>
+                        <div class="lm-cell lm-cell-header">C1 Context</div>
+                        <div class="lm-cell lm-cell-header">C2 Commission</div>
+                        <div class="lm-cell lm-cell-header">C3 Content</div>
+                        <div class="lm-cell lm-cell-header">C4 Criteria</div>
+                    </div>
+                    <div class="lm-row" data-level="quick">
+                        <div class="lm-cell lm-cell-label"><strong>Hỏi nhanh</strong></div>
+                        <div class="lm-cell lm-off"><span class="lm-dot"></span> Bỏ qua</div>
+                        <div class="lm-cell"><span class="lm-dot"></span> 1 câu</div>
+                        <div class="lm-cell lm-off"><span class="lm-dot"></span> Bỏ qua</div>
+                        <div class="lm-cell lm-off"><span class="lm-dot"></span> Bỏ qua</div>
+                    </div>
+                    <div class="lm-row active-level" data-level="normal">
+                        <div class="lm-cell lm-cell-label"><strong>Task thường</strong></div>
+                        <div class="lm-cell"><span class="lm-dot"></span> 1-2 câu</div>
+                        <div class="lm-cell"><span class="lm-dot"></span> Chi tiết</div>
+                        <div class="lm-cell"><span class="lm-dot"></span> Nếu có</div>
+                        <div class="lm-cell"><span class="lm-dot"></span> 2-3 điểm</div>
+                    </div>
+                    <div class="lm-row" data-level="important">
+                        <div class="lm-cell lm-cell-label"><strong>Task quan trọng</strong></div>
+                        <div class="lm-cell lm-highlight-c1"><span class="lm-dot"></span> 5W1H đầy đủ</div>
+                        <div class="lm-cell lm-highlight-c2"><span class="lm-dot"></span> 3 tầng đầy đủ</div>
+                        <div class="lm-cell lm-highlight-c3"><span class="lm-dot"></span> 4 loại đầy đủ</div>
+                        <div class="lm-cell lm-highlight-c4"><span class="lm-dot"></span> 2 mặt đầy đủ</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════ -->
+    <!-- SECTION 5: PROMPT BUILDER -->
+    <!-- ═══════════════════════════════════════ -->
+    <section class="section section-gradient" id="builder">
+        <div class="container">
+            <div class="section-header reveal">
+                <div class="section-tag">Công cụ</div>
+                <h2 class="section-title">Interactive Prompt Builder</h2>
+                <p class="section-desc">Xây brief 4C theo từng bước. Kết quả là một prompt hoàn chỉnh để copy-paste.</p>
+            </div>
+
+            <div class="builder-container reveal">
+                <!-- Step Indicator -->
+                <div class="builder-steps">
+                    <div class="step-indicator active" data-step="1">
+                        <div class="si-num">1</div>
+                        <span>Context</span>
+                    </div>
+                    <div class="step-line"></div>
+                    <div class="step-indicator" data-step="2">
+                        <div class="si-num">2</div>
+                        <span>Commission</span>
+                    </div>
+                    <div class="step-line"></div>
+                    <div class="step-indicator" data-step="3">
+                        <div class="si-num">3</div>
+                        <span>Content</span>
+                    </div>
+                    <div class="step-line"></div>
+                    <div class="step-indicator" data-step="4">
+                        <div class="si-num">4</div>
+                        <span>Criteria</span>
+                    </div>
+                </div>
+
+                <!-- Task Level in Builder -->
+                <div class="builder-level">
+                    <label>Chọn mức độ task để ẩn/hiện field phù hợp:</label>
+                    <div class="builder-level-btns">
+                        <button class="blvl-btn" data-builder-level="quick">⚡ Hỏi nhanh</button>
+                        <button class="blvl-btn active" data-builder-level="normal">📝 Task thường</button>
+                        <button class="blvl-btn" data-builder-level="important">🏆 Task quan trọng</button>
+                    </div>
+                </div>
+
+                <!-- Forms -->
+                <form class="builder-form" id="builder-form" novalidate>
+
+                    <!-- Step 1: Context -->
+                    <div class="builder-step active" data-step="1">
+                        <h3 class="step-title">C1 — Context <small>(Bối cảnh tổng thể)</small></h3>
+                        <p class="step-hint">AI phải HIỂU gì về bối cảnh trước khi làm việc?</p>
+
+                        <div class="form-group">
+                            <label>Who — Ai giao? Ai đọc?</label>
+                            <input type="text" id="f-who" placeholder="Ví dụ: Tôi là giám đốc Sellator. Đối tượng đọc là founder SME Việt Nam.">
+                            <span class="form-hint">Mô tả vai trò của bạn và đối tượng cuối</span>
+                        </div>
+                        <div class="form-group">
+                            <label>What — Việc gì? Dự án gì?</label>
+                            <input type="text" id="f-what" placeholder="Ví dụ: Viết bài LinkedIn trong chiến dịch content tháng 5">
+                            <span class="form-hint">Nằm trong dự án/chiến dịch nào?</span>
+                        </div>
+                        <div class="form-group">
+                            <label>Why — Mục đích thật sự?</label>
+                            <input type="text" id="f-why" placeholder="Ví dụ: Để thu 3-5 inbox khách hỏi dịch vụ tư vấn">
+                            <span class="form-hint">Không phải "làm cho có" mà "để đạt X"</span>
+                        </div>
+                        <div class="form-group">
+                            <label>Where + When + How — Kênh, thời hạn, tone?</label>
+                            <input type="text" id="f-other" placeholder="Ví dụ: Đăng LinkedIn, deadline thứ 6, tone chuyên gia thẳng thắn">
+                            <span class="form-hint">Kênh nào? Deadline? Tone/phong cách mong muốn?</span>
+                        </div>
+                        <div class="form-group skip-field" data-skip="quick">
+                            <label class="optional-label">✅ Đã đủ bối cảnh cho task này</label>
+                        </div>
+                        <button type="button" class="btn btn-primary step-next">Tiếp → C2 Commission</button>
+                    </div>
+
+                    <!-- Step 2: Commission -->
+                    <div class="builder-step" data-step="2">
+                        <h3 class="step-title">C2 — Commission <small>(Việc giao + Kỳ vọng)</small></h3>
+                        <p class="step-hint">AI phải LÀM gì? Mô tả đầy đủ 3 tầng dưới đây.</p>
+
+                        <div class="form-group">
+                            <label>1. Động từ chính xác</label>
+                            <input type="text" id="f-verb" placeholder="viết / phân tích / so sánh / tóm tắt / đề xuất / phản biện / chỉnh sửa / dịch">
+                            <span class="form-hint">Chọn động từ chính xác nhất cho task</span>
+                        </div>
+                        <div class="form-group">
+                            <label>2. Hình dung output — Format, độ dài, cấu trúc</label>
+                            <textarea id="f-output" rows="2" placeholder="Ví dụ: Bài 800 chữ, 3 đoạn, mở bằng câu hỏi, có 3 bài học cụ thể, kết bằng CTA"></textarea>
+                            <span class="form-hint">Format gì? Bao nhiêu chữ? Cấu trúc như thế nào?</span>
+                        </div>
+                        <div class="form-group">
+                            <label>3. Outcome — Kết quả thực tế sau khi có output</label>
+                            <input type="text" id="f-outcome" placeholder="Ví dụ: Người đọc hiểu được cách áp dụng framework 4C vào công việc hằng ngày">
+                            <span class="form-hint">Sau khi đọc xong, họ cần hành động gì?</span>
+                        </div>
+                        <button type="button" class="btn btn-secondary step-prev">← Quay lại</button>
+                        <button type="button" class="btn btn-primary step-next">Tiếp → C3 Content</button>
+                    </div>
+
+                    <!-- Step 3: Content -->
+                    <div class="builder-step" data-step="3">
+                        <h3 class="step-title">C3 — Content <small>(Nguyên liệu đầu vào)</small></h3>
+                        <p class="step-hint">AI DÙNG gì để làm? Nếu không có, bỏ qua bước này.</p>
+
+                        <div class="form-group">
+                            <label>Dữ liệu thô</label>
+                            <textarea id="f-data" rows="2" placeholder="Ví dụ: Số liệu từ báo cáo Q1 2026, case study đính kèm"></textarea>
+                            <span class="form-hint">Số liệu, trích dẫn, research cụ thể</span>
+                        </div>
+                        <div class="form-group">
+                            <label>Tài liệu nội bộ / Mẫu tham chiếu</label>
+                            <textarea id="f-refs" rows="2" placeholder="Ví dụ: Brand guideline Sellator, style bài LinkedIn cũ đính kèm"></textarea>
+                            <span class="form-hint">Brand guideline, SOP, bài mẫu làm tốt</span>
+                        </div>
+                        <div class="form-group skip-field" data-skip="quick">
+                            <label class="optional-label">✅ Không cần nguyên liệu cho task này</label>
+                        </div>
+                        <div class="form-group skip-field" data-skip="normal">
+                            <label class="optional-label">📎 Đã đủ hoặc không cần nguyên liệu</label>
+                        </div>
+                        <button type="button" class="btn btn-secondary step-prev">← Quay lại</button>
+                        <button type="button" class="btn btn-primary step-next">Tiếp → C4 Criteria</button>
+                    </div>
+
+                    <!-- Step 4: Criteria -->
+                    <div class="builder-step" data-step="4">
+                        <h3 class="step-title">C4 — Criteria <small>(Tiêu chí + Ranh giới)</small></h3>
+                        <p class="step-hint">AI KHÔNG ĐƯỢC gì? Tiêu chí để đánh giá output.</p>
+
+                        <div class="form-group">
+                            <label>✅ Checklist dương — Phải đạt</label>
+                            <textarea id="f-criteria-pos" rows="3" placeholder="Ví dụ:
+• Độ dài: 700-900 chữ
+• Tone: chuyên gia thẳng thắn, không nịnh
+• Có 2-3 số liệu cụ thể, có trích nguồn
+• Có CTA rõ ràng ở cuối"></textarea>
+                            <span class="form-hint">Định lượng (dài, ngắn, số mục) + định tính (tone, góc nhìn, cấu trúc)</span>
+                        </div>
+                        <div class="form-group">
+                            <label>❌ Checklist âm — Cấm phạm</label>
+                            <textarea id="f-criteria-neg" rows="3" placeholder="Ví dụ:
+• Không dùng sáo ngữ, không "trong thời đại..."
+• Không bịa số liệu, không trích nguồn không có thật
+• Không lặp ý, không xu nịnh
+• Không kết luận áp đặt, không lời khuyên pháp lý/y tế"></textarea>
+                            <span class="form-hint">Từ cấm, phong cách cấm, kết luận không được đưa ra</span>
+                        </div>
+                        <div class="form-group skip-field" data-skip="quick">
+                            <label class="optional-label">✅ Không cần tiêu chí chi tiết cho task nhanh</label>
+                        </div>
+                        <button type="button" class="btn btn-secondary step-prev">← Quay lại</button>
+                        <button type="button" class="btn btn-primary" id="generate-prompt">Tạo Prompt →</button>
+                    </div>
+                </form>
+
+                <!-- Output Area -->
+                <div class="builder-output" id="builder-output" style="display:none;">
+                    <div class="output-header">
+                        <h3>📋 Prompt hoàn chỉnh</h3>
+                        <div class="output-actions">
+                            <button class="btn btn-ghost btn-sm" id="copy-prompt">
+                                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+                                Copy
+                            </button>
+                            <button class="btn btn-ghost btn-sm" id="diagnose-prompt">🔍 Chẩn đoán</button>
+                            <button class="btn btn-ghost btn-sm" id="reset-builder">↺ Làm lại</button>
+                        </div>
+                    </div>
+                    <div class="output-content" id="output-content"></div>
+                    <div class="diagnose-result" id="diagnose-result" style="display:none;"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════ -->
+    <!-- SECTION 6: FEEDBACK LOOP -->
+    <!-- ═══════════════════════════════════════ -->
+    <section class="section section-dark" id="feedback">
+        <div class="container">
+            <div class="section-header reveal">
+                <div class="section-tag">Tối ưu output</div>
+                <h2 class="section-title">Feedback Loop — Vòng lặp tối ưu</h2>
+                <p class="section-desc">Output lần 1 hiếm khi dùng được ngay. Amateur sửa tay. Pro bắt AI tự sửa qua vòng lặp.</p>
+            </div>
+
+            <div class="feedback-loop-visual reveal">
+                <div class="flv-diagram">
+                    <div class="flv-node">
+                        <div class="flv-icon">📝</div>
+                        <div class="flv-label">Brief<br><small>(4C)</small></div>
+                    </div>
+                    <div class="flv-arrow">
+                        <div class="flv-arrow-line"></div>
+                        <div class="flv-arrow-head"></div>
+                    </div>
+                    <div class="flv-node">
+                        <div class="flv-icon">🤖</div>
+                        <div class="flv-label">Output<br><small>Lần 1</small></div>
+                    </div>
+                    <div class="flv-arrow">
+                        <div class="flv-arrow-line"></div>
+                        <div class="flv-arrow-head"></div>
+                    </div>
+                    <div class="flv-node flv-node-active">
+                        <div class="flv-icon">🔍</div>
+                        <div class="flv-label">Critique<br><small>theo Criteria</small></div>
+                    </div>
+                    <div class="flv-arrow">
+                        <div class="flv-arrow-line"></div>
+                        <div class="flv-arrow-head"></div>
+                    </div>
+                    <div class="flv-node">
+                        <div class="flv-icon">✨</div>
+                        <div class="flv-label">Output<br><small>Lần 2+</small></div>
+                    </div>
+                </div>
+                <p class="flv-caption">Vòng lặp: Brief → Output → Critique theo Criteria → Improve → Output tốt hơn</p>
+            </div>
+
+            <div class="feedback-tabs reveal">
+                <div class="ftab-list">
+                    <button class="ftab-btn active" data-ftab="1">
+                        <span class="ftab-num">1</span>
+                        <span>Tự phê (Self-critique)</span>
+                    </button>
+                    <button class="ftab-btn" data-ftab="2">
+                        <span class="ftab-num">2</span>
+                        <span>Đối chiếu (Cross-model)</span>
+                    </button>
+                    <button class="ftab-btn" data-ftab="3">
+                        <span class="ftab-num">3</span>
+                        <span>Human Feedback cụ thể</span>
+                    </button>
+                </div>
+
+                <div class="ftab-panels">
+                    <div class="ftab-panel active" id="ftab-1">
+                        <div class="ftab-content">
+                            <h4>Cách dùng đơn giản nhất — dùng được ngay cả cho user mới</h4>
+                            <div class="ftab-prompt-box">
+                                <p class="ftab-prompt-label">Prompt feedback mẫu:</p>
+                                <div class="ftab-prompt-text">
+                                    Dựa trên Criteria ở trên, chấm output này 1-10 cho từng mục. Chỉ ra 3 điểm yếu nhất. Rồi viết lại bản tốt hơn.
+                                </div>
+                                <button class="btn btn-ghost btn-sm copy-feedback" data-prompt="Dựa trên Criteria ở trên, chấm output này 1-10 cho từng mục. Chỉ ra 3 điểm yếu nhất. Rồi viết lại bản tốt hơn.">
+                                    📋 Copy prompt
+                                </button>
+                            </div>
+                            <div class="ftab-why">
+                                <span class="ftab-why-icon">💡</span>
+                                <p><strong>Tại sao hiệu quả?</strong> AI thường nhận ra lỗi của chính nó khi được yêu cầu critique, mặc dù ban đầu không tự kiểm tra.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="ftab-panel" id="ftab-2">
+                        <div class="ftab-content">
+                            <h4>Dùng cho task quan trọng — lấy output từ model A, critique bằng model B</h4>
+                            <div class="cross-model-flow">
+                                <div class="cm-step">
+                                    <span class="cm-num">1</span>
+                                    <div>
+                                        <strong>Model A tạo output</strong>
+                                        <p>Claude, ChatGPT, Gemini — tuỳ task</p>
+                                    </div>
+                                </div>
+                                <div class="cm-arrow">→</div>
+                                <div class="cm-step">
+                                    <span class="cm-num">2</span>
+                                    <div>
+                                        <strong>Copy sang Model B</strong>
+                                        <p>Chọn model có góc nhìn khác</p>
+                                    </div>
+                                </div>
+                                <div class="cm-arrow">→</div>
+                                <div class="cm-step">
+                                    <span class="cm-num">3</span>
+                                    <div>
+                                        <strong>Model B critique theo Criteria</strong>
+                                        <p>Dùng prompt từ bước 1</p>
+                                    </div>
+                                </div>
+                                <div class="cm-arrow">→</div>
+                                <div class="cm-step">
+                                    <span class="cm-num">4</span>
+                                    <div>
+                                        <strong>Quay lại Model A chỉnh</strong>
+                                        <p>Kết hợp critique để viết bản cuối</p>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="ftab-tip">
+                                <span>🎯</span>
+                                <p>Chọn model critique có góc nhìn khác: model chính thống critique + model contrarian phản biện, hoặc model mạnh về reasoning critique thay vì generate.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="ftab-panel" id="ftab-3">
+                        <div class="ftab-content">
+                            <h4>Feedback tốt = Cụ thể + Ngắn + Actionable</h4>
+                            <div class="feedback-examples">
+                                <div class="fe-bad">
+                                    <div class="fe-label fe-bad-label">❌ Feedback tệ</div>
+                                    <div class="fe-item">"Hay hơn nữa đi"</div>
+                                    <div class="fe-item">"Chưa được"</div>
+                                    <div class="fe-item">"Viết lại đi"</div>
+                                    <div class="fe-item">"Cải thiện nhé"</div>
+                                    <div class="fe-problem">→ AI đoán mò → vòng lặp vô tận</div>
+                                </div>
+                                <div class="fe-good">
+                                    <div class="fe-label fe-good-label">✅ Feedback tốt</div>
+                                    <div class="fe-item">"Đoạn 2 sáo rỗng — thay bằng 1 ví dụ cụ thể về case X"</div>
+                                    <div class="fe-item">"Bỏ câu cuối vì lặp ý với đoạn 1"</div>
+                                    <div class="fe-item">"Thêm 1 số liệu ở đoạn mở, nguồn: báo cáo Y"</div>
+                                    <div class="fe-item">"CTA mờ — thay bằng 'Liên hệ: [email]'"</div>
+                                    <div class="fe-solution">→ 1-2 vòng là xong</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="when-stop reveal">
+                <h3>Khi nào dừng lặp?</h3>
+                <div class="stop-rules">
+                    <div class="stop-rule">
+                        <span class="sr-icon">✅</span>
+                        <p>Output đạt ≥80% Criteria → dừng, chỉnh tay phần còn lại</p>
+                    </div>
+                    <div class="stop-rule">
+                        <span class="sr-icon">🔄</span>
+                        <p>Lặp 3 lần mà không cải thiện → vấn đề ở brief, không phải output. Quay lại sửa 4C.</p>
+                    </div>
+                    <div class="stop-rule">
+                        <span class="sr-icon">⚖️</span>
+                        <p>Chi phí/thời gian lặp > chi phí tự viết lại → tự viết.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════ -->
+    <!-- SECTION 7: HUMAN ACCOUNTABILITY CHECKLIST -->
+    <!-- ═══════════════════════════════════════ -->
+    <section class="section" id="checklist">
+        <div class="container">
+            <div class="section-header reveal">
+                <div class="section-tag">Trách nhiệm cuối</div>
+                <h2 class="section-title">Human Accountability Checklist</h2>
+                <p class="section-desc">Trước khi bấm gửi/publish — hỏi 3 câu này. AI là công cụ, không phải tác giả.</p>
+            </div>
+
+            <div class="checklist-container reveal">
+                <div class="checklist-progress">
+                    <div class="cp-bar"><div class="cp-fill" id="checklist-fill"></div></div>
+                    <span class="cp-label" id="checklist-label">0 / 3 câu trả lời</span>
+                </div>
+
+                <div class="checklist-items">
+                    <div class="cl-question" data-q="1">
+                        <div class="clq-header">
+                            <div class="clq-check">
+                                <input type="checkbox" id="q1" class="cl-checkbox">
+                                <label for="q1" class="cl-check-label"></label>
+                            </div>
+                            <div class="clq-number">1</div>
+                            <div class="clq-text">
+                                <strong>Outcome có khớp không?</strong>
+                                <p>Output này có đạt được outcome mong muốn ở C2 Commission không? (Không phải "có đúng Criteria" mà "có phục vụ mục đích thật".)</p>
+                            </div>
+                        </div>
+                        <div class="clq-hint">💡 Đặt câu hỏi: "Nếu đọc xong, mình có thể hành động được không?"</div>
+                    </div>
+
+                    <div class="cl-question" data-q="2">
+                        <div class="clq-header">
+                            <div class="clq-check">
+                                <input type="checkbox" id="q2" class="cl-checkbox">
+                                <label for="q2" class="cl-check-label"></label>
+                            </div>
+                            <div class="clq-number">2</div>
+                            <div class="clq-text">
+                                <strong>Rủi ro gì nếu publish?</strong>
+                                <p>Sai sự thật? Vi phạm bản quyền? Đụng chạm (chính trị, tôn giáo, đối thủ)? Rò rỉ thông tin nội bộ?</p>
+                            </div>
+                        </div>
+                        <div class="clq-hint">⚠️ AI bịa số liệu rất tự nhiên. Mọi số liệu, trích dẫn phải verify nguồn gốc.</div>
+                    </div>
+
+                    <div class="cl-question cl-question-critical" data-q="3">
+                        <div class="clq-header">
+                            <div class="clq-check">
+                                <input type="checkbox" id="q3" class="cl-checkbox">
+                                <label for="q3" class="cl-check-label"></label>
+                            </div>
+                            <div class="clq-number">3</div>
+                            <div class="clq-text">
+                                <strong>Mình có dám ký tên không?</strong>
+                                <p>Nếu publish dưới tên mình và có hậu quả, mình có dám đứng ra chịu trách nhiệm không?</p>
+                            </div>
+                        </div>
+                        <div class="clq-warning" id="q3-warning">
+                            ⚠️ Trả lời "không" → KHÔNG publish. Đơn giản vậy thôi.
+                        </div>
+                    </div>
+                </div>
+
+                <div class="checklist-result" id="checklist-result">
+                    <div class="cr-ready" id="cr-ready" style="display:none;">
+                        <span class="cr-icon">🎉</span>
+                        <h3>Sẵn sàng publish!</h3>
+                        <p>Đã kiểm tra đủ 3 câu. Output đi qua cửa của bạn — bạn chịu trách nhiệm cuối cùng.</p>
+                    </div>
+                    <div class="cr-not-ready" id="cr-not-ready">
+                        <span class="cr-icon">⏳</span>
+                        <h3>Chưa sẵn sàng</h3>
+                        <p>Còn câu chưa trả lời. Đừng vội gửi.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="accountability-rules reveal">
+                <h3>Những điều không được quên</h3>
+                <div class="ar-grid">
+                    <div class="ar-item">
+                        <span class="ar-icon">⚖️</span>
+                        <p>AI không phải luật sư, bác sĩ, kế toán. Output liên quan pháp lý/y tế/tài chính quan trọng → phải có chuyên gia người thật review.</p>
+                    </div>
+                    <div class="ar-item">
+                        <span class="ar-icon">🔍</span>
+                        <p>AI bịa nguồn rất tự nhiên. Mọi số liệu, trích dẫn, case study phải verify nguồn gốc trước khi dùng.</p>
+                    </div>
+                    <div class="ar-item">
+                        <span class="ar-icon">📣</span>
+                        <p>Output AI đăng công khai → coi như bạn tự viết. Không đổ lỗi được cho AI khi có sai sót.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════ -->
+    <!-- FOOTER -->
+    <!-- ═══════════════════════════════════════ -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-inner">
+                <div class="footer-left">
+                    <span class="footer-logo">4C</span>
+                    <p>Framework AI Delegation — Giao việc cho AI hiệu quả</p>
+                </div>
+                <div class="footer-right">
+                    <p>Nguyên tắc: <strong>Brief tốt + Lặp đúng cách + Review có trách nhiệm</strong></p>
+                    <p class="footer-quote">"Output AI nhạt không phải do AI dở — mà do brief sai."</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="app.js"></script>
+</body>
+</html>
